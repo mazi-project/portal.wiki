@@ -5,8 +5,16 @@ The Mazizone Administration Panel allows the initiator of a MAZI Zone to customi
 
 The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin_documentation noting that many of the administrative actions are restricted in the demo version.
 
-If you have any questions or feedback please add a new issue in this github repository: https://github.com/mazi-project/portal
+If you have any questions or feedback please add a new issue here: https://github.com/mazi-project/portal/issues
 
+### First tasks
+
+When you connect for the first time to your MAZI Zone, and open a browser, you will redirected to perform a few important administration tasks: 
+* Set the administrator password
+* Set the correct date/time
+* Set the network name (SSID) of your MAZI zone
+
+Note that your MAZI Zone is initially configured at the offline mode. So, if you have already plugged in your Raspberry Pi an additional USB WiFi adaptor (among the ones listed here), you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
 
 
 ### Dashboard
